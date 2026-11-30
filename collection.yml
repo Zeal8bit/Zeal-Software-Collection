@@ -634,7 +634,6 @@ dependencies:
     build:
       artifacts:
         - bin/sokoban.bin
-        - bin/assets
       root: /games/sokoban
     depends_on:
       - Zeal8bit/Zeal-VideoBoard-SDK
