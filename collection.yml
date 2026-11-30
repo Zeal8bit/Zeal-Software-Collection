@@ -629,6 +629,30 @@ dependencies:
       - zeal-xonix
       - xonix
 
+  - id: CaPusto/zeal-sokoban
+    repo: https://github.com/CaPusto/zeal-sokoban.git
+    build:
+      artifacts:
+        - bin/sokoban.bin
+        - bin/assets
+      root: /games/sokoban
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-coreutils
+      - zoul0813/zeal-game-dev-kit
+    metadata:
+      screenshot: https://github.com/CaPusto/zeal-sokoban/blob/main/docs/splash.png
+      name: zeal-sokoban
+      category:
+        - game
+      description: Sokoban game remake for the Zeal 8-bit Computer
+      author:
+        name: CaPusto
+        link: https://github.com/CaPusto
+    aliases:
+      - zeal-sokoban
+      - sokoban
+
   # Demos
   - id: zoul0813/zeal-boing
     repo: https://github.com/zoul0813/zeal-boing.git
