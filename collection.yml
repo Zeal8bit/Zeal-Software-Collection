@@ -229,12 +229,13 @@ dependencies:
     build:
       artifacts:
         - bin/zdungeon
-        - bin/assets
+        - bin/zdungeon.zar
       root: /games/zdungeon
     depends_on:
       - Zeal8bit/Zeal-VideoBoard-SDK
       - zoul0813/zeal-coreutils
       - zoul0813/zeal-game-dev-kit
+      - zoul0813/zeal-archiver
     metadata:
       screenshot: https://raw.githubusercontent.com/harlock74/zeal-dungeon-of-zeal/main/screenshots/1.png
       name: Dungeon of Zeal
