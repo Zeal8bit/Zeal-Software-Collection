@@ -657,6 +657,30 @@ dependencies:
       - sokoban
 
   # Demos
+  - id: zoul0813/zeal-paper-parade-2026
+    repo: https://github.com/zoul0813/zeal-paper-parade-2026.git
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-coreutils
+      - zoul0813/zeal-game-dev-kit
+      - zoul0813/zeal-archiver
+    build:
+      tool: cmake
+      artifacts:
+        - bin/
+      root: /demos/parade
+    metadata:
+      screenshot: https://raw.githubusercontent.com/zoul0813/zeal-paper-parade-2026/main/assets/title.gif
+      name: Paper Parade
+      category:
+        - demo
+      description: Six cut-paper holiday scenes with a four-voice chiptune score for the Zeal 8-bit
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
+    aliases:
+      - parade
+
   - id: zoul0813/zeal-boing
     repo: https://github.com/zoul0813/zeal-boing.git
     depends_on:

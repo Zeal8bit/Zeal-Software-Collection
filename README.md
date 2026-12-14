@@ -40,6 +40,7 @@ Projects marked with:
 * [zeal-sokoban](https://github.com/CaPusto/zeal-sokoban.git) by [@CaPusto](https://github.com/CaPusto): Sokoban game remake for the Zeal 8-bit Computer
 
 ## 💾 Demo
+* [Paper Parade](https://github.com/zoul0813/zeal-paper-parade-2026.git) by [@zoul0813](https://github.com/zoul0813): Six cut-paper holiday scenes with a four-voice chiptune score for the Zeal 8-bit
 * [Zeal Boing](https://github.com/zoul0813/zeal-boing.git) by [@zoul0813](https://github.com/zoul0813): Boing Ball-inspired demo for Zeal 8-bit Computer
 * [Zeal Plasma](https://github.com/zoul0813/zeal-plasma.git) by [@zoul0813](https://github.com/zoul0813): Text-mode plasma demo for Zeal
 * [Zeal Matrix](https://github.com/zoul0813/zeal-matrix.git) by [@zoul0813](https://github.com/zoul0813): Matrix demo for Zeal 8-bit Computer
