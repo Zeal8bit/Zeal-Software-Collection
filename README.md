@@ -38,6 +38,7 @@ Projects marked with:
 * [zeal-lines](https://github.com/CaPusto/zeal-lines.git) by [@CaPusto](https://github.com/CaPusto): Lines game for Zeal 8-bit Computer
 * [zeal-xonix](https://github.com/CaPusto/zeal-xonix.git) by [@CaPusto](https://github.com/CaPusto): Xonix game for Zeal 8-bit Computer
 * [zeal-sokoban](https://github.com/CaPusto/zeal-sokoban.git) by [@CaPusto](https://github.com/CaPusto): Sokoban game remake for the Zeal 8-bit Computer
+* [gem-digger](https://github.com/CaPusto/gem-digger.git) by [@CaPusto](https://github.com/CaPusto): A Boulder Dash / Digger-style arcade puzzle game for the Zeal 8-bit Computer.
 
 ## 💾 Demo
 * [Paper Parade](https://github.com/zoul0813/zeal-paper-parade-2026.git) by [@zoul0813](https://github.com/zoul0813): Six cut-paper holiday scenes with a four-voice chiptune score for the Zeal 8-bit

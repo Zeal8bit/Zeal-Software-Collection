@@ -656,6 +656,35 @@ dependencies:
       - zeal-sokoban
       - sokoban
 
+  - id: CaPusto/gem-digger
+    repo: https://github.com/CaPusto/gem-digger.git
+    build:
+      artifacts:
+      - bin/gem-digger.bin
+      - bin/levels.dat
+      - bin/rockroll.bin
+      - bin/sfx0.bin
+      - bin/splash.ztm
+      - bin/splash.ztp
+      - bin/splash.zts
+      - bin/sprites.bin
+      root: /games/gem-digger
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-coreutils
+      - zoul0813/zeal-game-dev-kit
+    metadata:
+      screenshot: https://raw.githubusercontent.com/CaPusto/gem-digger/main/docs/game.png
+      name: gem-digger
+      category:
+        - game
+      description: A Boulder Dash / Digger-style arcade puzzle game for the Zeal 8-bit Computer.
+      author:
+        name: CaPusto
+        link: https://github.com/CaPusto
+    aliases:
+      - gem-digger
+
   # Demos
   - id: zoul0813/zeal-paper-parade-2026
     repo: https://github.com/zoul0813/zeal-paper-parade-2026.git
