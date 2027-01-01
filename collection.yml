@@ -829,6 +829,95 @@ dependencies:
     aliases:
       - ed
 
+  - id: zoul0813/zeal-sprite-editor
+    repo: https://github.com/zoul0813/zeal-sprite-editor.git
+    build:
+      tool: cmake
+      artifacts:
+        - bin/zse.bin
+      root: /apps
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-ui-lib
+    metadata:
+      screenshot: https://raw.githubusercontent.com/zoul0813/zeal-sprite-editor/main/examples/editor.png
+      name: Zeal Sprite Editor
+      category:
+        - software
+      description: Edit sprites, tilesets and palettes for the Zeal Video Board
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
+    aliases:
+      - zse
+
+  - id: zoul0813/zeal-tilemap-editor
+    repo: https://github.com/zoul0813/zeal-tilemap-editor.git
+    build:
+      tool: cmake
+      artifacts:
+        - bin/ztme.bin
+      root: /apps
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-ui-lib
+    metadata:
+      screenshot: https://raw.githubusercontent.com/zoul0813/zeal-tilemap-editor/main/examples/editor.png
+      name: Zeal Tilemap Editor
+      category:
+        - software
+      description: Build tilemaps for the Zeal Video Board
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
+    aliases:
+      - ztme
+
+  - id: zoul0813/zeal-font-editor
+    repo: https://github.com/zoul0813/zeal-font-editor.git
+    build:
+      tool: cmake
+      artifacts:
+        - bin/zfe.bin
+      root: /apps
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-ui-lib
+    metadata:
+      screenshot: https://raw.githubusercontent.com/zoul0813/zeal-font-editor/main/examples/editor.png
+      name: Zeal Font Editor
+      category:
+        - software
+      description: Create and edit bitmap fonts for Zeal
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
+    aliases:
+      - zfe
+
+  - id: zoul0813/zeal-sound-editor
+    repo: https://github.com/zoul0813/zeal-sound-editor.git
+    build:
+      tool: cmake
+      artifacts:
+        - bin/zsfe.bin
+      root: /apps
+    depends_on:
+      - Zeal8bit/Zeal-VideoBoard-SDK
+      - zoul0813/zeal-game-dev-kit
+      - zoul0813/zeal-ui-lib
+    metadata:
+      screenshot: https://raw.githubusercontent.com/zoul0813/zeal-sound-editor/main/examples/editor.png
+      name: Zeal Sound FX Editor
+      category:
+        - software
+      description: Create, preview and export sound effects for Zeal
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
+    aliases:
+      - zsfe
+
   - id: zoul0813/zeal-piano
     repo: https://github.com/zoul0813/zeal-piano.git
     depends_on:
@@ -1125,6 +1214,27 @@ dependencies:
         link: https://github.com/zoul0813
     aliases:
       - zgdk
+
+  - id: zoul0813/zeal-ui-lib
+    repo: https://github.com/zoul0813/zeal-ui-lib.git
+    aliases:
+      - zui
+    build:
+      commands:
+        - cmake -S . -B build -DZUI_BUILD_DARK_THEME=ON
+        - cmake --build build --target zui_sdk
+      stage: false
+    env:
+      - name: ZUI_PATH
+        path: build/sdk
+    metadata:
+      name: Zeal UI Library
+      category:
+        - library
+      description: Themeable bitmap UI toolkit for Zeal
+      author:
+        name: zoul0813
+        link: https://github.com/zoul0813
 
   - id: Zeal8bit/Zeal-NativeEmulator
     repo: https://github.com/Zeal8bit/Zeal-NativeEmulator.git
