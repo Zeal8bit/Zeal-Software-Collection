@@ -51,6 +51,10 @@ Projects marked with:
 * [ZShell](https://github.com/zoul0813/zeal-zshell.git) by [@zoul0813](https://github.com/zoul0813): Shell for Zeal 8-bit OS with history and batch processing
 * [Zepto](https://github.com/Zeal8bit/Zepto.git) by [@Zeal8bit](https://github.com/Zeal8bit): Nano-inspired text editor written in Z80 assembly
 * [Zeal Ed](https://github.com/zoul0813/zeal-ed.git) by [@zoul0813](https://github.com/zoul0813) ⚠️: Line-oriented ed text editor for Zeal 8-bit OS
+* [Zeal Sprite Editor](https://github.com/zoul0813/zeal-sprite-editor.git) by [@zoul0813](https://github.com/zoul0813): Edit sprites, tilesets and palettes for the Zeal Video Board
+* [Zeal Tilemap Editor](https://github.com/zoul0813/zeal-tilemap-editor.git) by [@zoul0813](https://github.com/zoul0813): Build tilemaps for the Zeal Video Board
+* [Zeal Font Editor](https://github.com/zoul0813/zeal-font-editor.git) by [@zoul0813](https://github.com/zoul0813): Create and edit bitmap fonts for Zeal
+* [Zeal Sound FX Editor](https://github.com/zoul0813/zeal-sound-editor.git) by [@zoul0813](https://github.com/zoul0813): Create, preview and export sound effects for Zeal
 * [Zeal Piano](https://github.com/zoul0813/zeal-piano.git) by [@zoul0813](https://github.com/zoul0813): Playable piano for Zeal 8-bit Computer
 * [Zeal QR](https://github.com/zoul0813/zeal-qr.git) by [@zoul0813](https://github.com/zoul0813): QR Code generator for Zeal 8-bit Computer
 * [Zeal Music Tracker](https://github.com/zoul0813/zeal-music-tracker.git) by [@zoul0813](https://github.com/zoul0813): Music tracker for Zeal 8-bit Computer
@@ -64,6 +68,7 @@ Projects marked with:
 * [Zeal Coreutils](https://github.com/zoul0813/zeal-coreutils.git) by [@zoul0813](https://github.com/zoul0813): Alternative shell core commands and extra utilities
 * [Zeal VideoBoard SDK](https://github.com/Zeal8bit/Zeal-VideoBoard-SDK.git) by [@Zeal8bit](https://github.com/Zeal8bit): SDK for the Zeal 8-bit Video Board
 * [Zeal Game Dev Kit](https://github.com/zoul0813/zeal-game-dev-kit.git) by [@zoul0813](https://github.com/zoul0813): Game development kit for Zeal 8-bit Computer
+* [Zeal UI Library](https://github.com/zoul0813/zeal-ui-lib.git) by [@zoul0813](https://github.com/zoul0813): Themeable bitmap UI toolkit for Zeal
 * [Zeal Archiver](https://github.com/zoul0813/zeal-archiver.git) by [@zoul0813](https://github.com/zoul0813): Archive utility for Zeal 8-bit software
 * [ZealFS](https://github.com/Zeal8bit/ZealFS.git) by [@Zeal8bit](https://github.com/Zeal8bit): File system for small storage devices used by Zeal 8-bit OS
 
